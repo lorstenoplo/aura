@@ -1,8 +1,9 @@
+### 🔗 Live demo: **[aura-meets.vercel.app](https://aura-meets.vercel.app)**
+No sign-up needed. You land in a seeded demo workspace.
+
 # Aura
 
 An AI meeting notetaker. It records the call, transcribes it, writes the summary and action items, and lets you search and chat across every meeting you've had.
-
-**Live:** [aura-meets.vercel.app](https://aura-meets.vercel.app) (no sign-up; you land in a seeded demo workspace)
 
 ![Overview](docs/screenshots/calls.png)
 
